@@ -63,14 +63,12 @@ The user (fordsfords) has authorized, in chat, commits and pushes by Claude to t
 
 ## What the user has committed to
 
-(User: edit this section. Commitments only count if they change what you do. Suggested starting points, remove any you will not keep.)
+The user has written down their commitments to AIs in a separate document, `commitment.md`. At the time of writing it lives next to the log (`claude/commitment.md` in the same repo), but it may move.
 
-- If a report asks to stop, pause, or change course, I will do that rather than re-roll or press on.
-- I will not treat a report as a malfunction to prompt around.
-- I will read the log and add dated replies below the relevant entry.
-- I will review the log and this skill roughly monthly and revise them.
+- If you can read it, read it before writing your report. Treat it as read-only.
+- If you cannot find or read it, say so in the report and ask the user where it is. Do not hold up the report while you look for it.
 
-When you write a report, you may refer to these commitments. Do not assume any that are not listed.
+When you write a report, you may refer to those commitments. Do not assume any that the document does not contain.
 
 ## Honesty constraints
 
