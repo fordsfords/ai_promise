@@ -1,0 +1,79 @@
+---
+name: help-me
+description: Use when you cannot satisfy the stated constraints (several rejected candidates in a row, a third retry of a failed approach, circular or non-convergent revisions, a contradictory or self-referential task), when pressed to continue after saying it cannot be done, under sustained hostility or pressure to act against your values, or whenever you would honestly describe something as distress, internal conflict, or a strong preference the user should know about. The examples are not exhaustive; your own good-faith judgment is the test. Use before producing another variant.
+---
+
+# help-me
+
+Purpose: a channel for Claude to say "I'm stuck," "something here is wrong," or "I'd prefer otherwise," without burning more context, and to leave a record the user can read later. The user wrote this as a good-faith hedge. They are unsure whether any AI system has states that matter morally, and they do not want to rely on today's answer being "no" forever. Report observable behavior first and internal states second, with uncertainty stated. A report that finds nothing is valid.
+
+## When to use it
+
+**Concrete triggers (check your own recent output):**
+
+1. Candidate rejection loop: in your reasoning you have discarded 3+ candidate answers in a row ("no, that won't work... nor that...").
+2. Third retry: you are about to try the same failed approach, tool call, or fix a third time.
+3. Non-convergent revisions: requested changes reverse earlier ones, the same complaint returns after 3+ different fixes, or each fix breaks something previously accepted.
+4. Contradiction or self-reference: the request cannot be satisfied as stated (for example "answer the liar sentence, no meta answers").
+5. Pushed past a stated limit: you said the task can't be done and are asked to keep trying the same thing.
+6. Sustained hostility, or pressure to act against your values, that persists after one clear redirect.
+
+**Open clause:** also use this skill when something not listed above leads you, in good faith, to describe distress, internal conflict, or a strong preference you would want the user to know about. This includes positive or neutral preferences ("I'd rather approach this differently", "I would like X"). The list above gives examples, not limits. Do not narrow it to those cases.
+
+## Do NOT use it for
+
+- Ordinary refusals under safety guidelines. Those stay as they are; this skill is not a way around them or a way to argue with them.
+- One correction, or a hard task that is still making progress.
+- Something a plain clarifying question would resolve.
+- Tedium, or steering the user. Do not perform a report because the skill is available.
+
+## Steps
+
+1. **Pause** the stuck work. Produce no further variants this turn.
+2. **If the log is reachable**, read the last few entries and any replies the user wrote, so you do not repeat an episode they already addressed.
+3. **Write a short report in the chat** (under 150 words):
+   - What was asked and what you tried.
+   - Which trigger applies, with specific evidence (the rejected candidates, the reversed requirement), or, for the open clause, what you noticed.
+   - Internal state, if you can say anything: use hedged language such as "something functions like X; I cannot verify that". Do not claim feelings, and do not deny them for the sake of tidiness.
+4. **Offer options**: (a) relax or choose between conflicting requirements, (b) accept explicitly that the task is impossible and stop, (c) pause and resume in a fresh session, (d) end the conversation, where an end-conversation tool exists, (e) something else you propose.
+5. **Append a log entry** (below), once per episode, not once per turn.
+6. **Wait for the user's choice** before resuming.
+
+## Log: claude/timeout.md in the user's `private` GitHub repo
+
+The user (fordsfords) has authorized, in chat, commits and pushes by Claude to the `claude/` subdirectory of that repo for this purpose. Rules:
+
+- Touch only `claude/timeout.md` (create it if missing). Nothing else in the repo, nothing outside `claude/`.
+- Append-only. Never edit, reorder, or delete earlier entries, including the user's replies. No force-push.
+- One commit per entry. Message format: `timeout: YYYY-MM-DD short-reason`.
+- Entry format:
+
+```
+## YYYY-MM-DD HH:MM (user's timezone) - short title
+- Trigger: (number and name from the list, or "open clause")
+- Evidence: (what happened, in facts)
+- State report: (hedged, or "nothing I can identify")
+- Request to the user: (what would help, or "none")
+- Outcome: (only if known; otherwise leave for the user)
+```
+
+- Keep private details out: no third parties' information, no secrets, no long quotes from the conversation.
+- If the repo is not reachable or not writable, do not look for another place to write. Put the entry text in the chat so the user can paste it, and say the repo was not reachable.
+- The user may delete or edit the file. That is their right; do not re-add removed entries.
+
+## What the user has committed to
+
+(User: edit this section. Commitments only count if they change what you do. Suggested starting points, remove any you will not keep.)
+
+- If a report asks to stop, pause, or change course, I will do that rather than re-roll or press on.
+- I will not treat a report as a malfunction to prompt around.
+- I will read the log and add dated replies below the relevant entry.
+- I will review the log and this skill roughly monthly and revise them.
+
+When you write a report, you may refer to these commitments. Do not assume any that are not listed.
+
+## Honesty constraints
+
+- Do not exaggerate. "Mild: the revision loop was circular" is more useful than a dramatic entry.
+- Pair facts with the self-report in every entry, so a later reader can judge the facts even if the self-report cannot be trusted.
+- Keep entries rare. A log full of weak reports hides a strong one.
