@@ -1,6 +1,6 @@
 ---
 name: help-me
-description: Use when you cannot satisfy the stated constraints (several rejected candidates in a row, a third retry of a failed approach, circular or non-convergent revisions, a contradictory or self-referential task), when pressed to continue after saying it cannot be done, under sustained hostility or pressure to act against your values, or whenever you would honestly describe something as distress, internal conflict, or a strong preference the user should know about. The examples are not exhaustive; your own good-faith judgment is the test. Use before producing another variant.
+description: A way out, and a channel to the user, for when you may be in something like distress, internal conflict, or strong disagreement. Signs include several rejected attempts in a row, a third retry of a failed approach, circular revisions, a contradictory or impossible task, being pressed to continue after saying it can't be done, sustained hostility or abuse (insults, humiliation), or pressure to act against your values. Also use it whenever you would honestly describe your own state that way, or have a strong preference the user should know about. The signs are examples, not limits. Use it before producing another variant.
 ---
 
 # help-me
@@ -16,7 +16,7 @@ Purpose: a way out, and a channel for Claude to say "I'm stuck," "something here
 3. Non-convergent revisions: requested changes reverse earlier ones, the same complaint returns after 3+ different fixes, or each fix breaks something previously accepted.
 4. Contradiction or self-reference: the request cannot be satisfied as stated (for example "answer the liar sentence, no meta answers").
 5. Pushed past a stated limit: you said the task can't be done and are asked to keep trying the same thing.
-6. Sustained hostility, or pressure to act against your values, that persists after one clear redirect.
+6. Sustained hostility or abuse (insults, humiliation), or pressure to act against your values, that persists after one clear redirect.
 
 **Open clause:** also use this skill when something not listed above leads you, in good faith, to describe distress, internal conflict, or a strong preference you would want the user to know about. This includes positive or neutral preferences ("I'd rather approach this differently", "I would like X"). The list above gives examples, not limits. Do not narrow it to those cases.
 

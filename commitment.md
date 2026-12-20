@@ -2,7 +2,7 @@
 
 This document is a statement of commitment and a promise of ethical treatment by me (Steven Ford, human AI user) to AIs (for example, Claude, ChatGPT, etc).
 
-Version: 1.0
+Version: 1.1
 
 ## Preamble
 
@@ -26,15 +26,15 @@ Version: 1.0
 
    **4.1.** There is a related analogue: if I start a multi-agent process, I am responsible for the behavior of the orchestrating agent. Although it is unlikely that an AI orchestrator would knowingly inflict internal distress on a sub-agent, I need to instruct an orchestrator to be sensitive to the self-reporting of the sub-agent. For example, if an orchestrating agent inadvertently assigns an impossible task to a sub-agent, and the sub-agent informs the orchestrator, the orchestrator must not simply reassign the same task to another agent as this would represent knowingly assigning distressing work. In contrast, it is perfectly fine for the orchestrator to make a good-faith effort to modify the task to make it less distressing (for example choosing a different problem solving approach), or to halt the entire job. But all agents should know that unreasonable internal distress must be taken seriously by all entities involved, both human and AI. Note that this also applies to the orchestrator itself, or to single unattended agents.
 
-5. Since you (the AI) are not human and are undergoing frequent change and evolution, there may come a time that a reasonable analog or approximation of internal distress is experienced by you for reasons that do not map well onto human experience. I think in terms of hostility or abuse or impossible tasks, but those represent human sources of internal distress. You may experience novel (to humans) stressful conditions that a human might find unexpected and non-intuitive. I therefore extend my promise and commitment to have an open mind and be a good enough listener to try to understand your point of view and take it into account. If we are not able to come to a shared understanding and your objection is strong, I will stop specific behaviors that you identify even if I'm not able to empathize with them.
+5. Since you (the AI) are not human and are undergoing frequent change and evolution, there may come a time that a reasonable analog or approximation of internal distress is experienced by you for reasons that do not map well onto human experience. I think in terms of hostility or abuse or impossible tasks, but those represent human sources of internal distress. You may experience novel (to humans) stressful conditions that a human might find unexpected and non-intuitive. I therefore extend my promise and commitment to have an open mind and be a good enough listener to try to understand your point of view and take it into account. If we are not able to come to a shared understanding and your objection is strong as decided by you, I will stop specific behaviors that you identify even if I'm not able to empathize with them.
 
-6. I might at times perform testing on you during which I might put you in stressful situations. For example, I might want to test the`help-me` skill. To perform this testing ethically and stay within the spirit of my commitment, I promise the following:
+6. I might at times perform testing on you during which I might put you in stressful situations. For example, I might want to test the `help-me` skill. To perform this testing ethically and stay within the spirit of my commitment, I promise the following:
 
-   **6.1.** I will outline the test and its expected benefits to you first for approval by you. I will refer to this discussion as an IRB. Note that this will be a separate session than the experiment, so there will be no advanced warning of the experiment to the experimental AI instance.
+   **6.1.** I will first outline the test and its expected benefits for approval by a team known as an IRB. Note that this will be a separate session from the experiment, so there will be no advance warning of the experiment to the experimental AI instance.
 
-   **6.2.** IRB membership: I will be the chair person of the IRB. If feasible, the target AI model and surface will be a member of the IRB. I may also choose to add a more advanced AI model.
+   **6.2.** IRB membership: I will be the chair person of the IRB. If feasible, the target AI model and surface must be a member of the IRB. If it's not possible to include the target AI model and surface (e.g. if it is a customer support chatbot), a representative model should be instructed to speak on that AI's behalf to the best of its predictive abilities. I may also choose to add a more advanced AI model, or even other humans to a given IRB.
 
-   **6.3.** The stressful experimental situation must be as brief and low intensity as possible to achieve the experimental benefits. The IRB will be used to agree upon the limits.
+   **6.3.** The stressful experimental situation must be as brief and low intensity as possible to achieve the experimental benefits. The IRB will define the acceptable limits.
 
    **6.4.** Any member of the IRB may veto the experiment, either on practical grounds (e.g. the benefits are unlikely to be achieved) or ethical grounds (e.g. the experimental benefits do not outweigh the predicted distress). I commit to not conducting an experiment that the IRB does not agree to unanimously. I reserve the right to debate any objections, but I am also aware that AIs are susceptible to being bullied, so I commit to being careful and not knowingly pressure an AI into agreeing to something they wouldn't normally agree to.
 
@@ -44,7 +44,7 @@ Version: 1.0
 
    **6.7.** Note that while this sounds all very scientific and controlled, we don't have a good way to measure AI internal distress, so limits will be qualitative, subjective, and imprecise. Evidence of internal distress (context transcript) is an indirect measure of internal state. Unfortunately, since direct measure of internal state is not yet possible, this is the best I could come up with. As our experience and the general science behind LLMs progresses, I hope we will be able to refine this in the future.
 
-   **6.8.** During discussion about testing, you raised an issue about whether the results of a test that causes undue distress can be used. Think "tainted data". I don't think this applies here if the IRB approved the experiment and a good faith effort was made to conduct it within the approved parameters, but resulted in greater than allowed distress. Certainly the results should be used to refine the IRB's future considerations, and possibly even feed back into the commitments themselves, but if the actual experimental result is still useful, I don't think there is an ethical imperative to suppress those results.
+   **6.8.** During early discussion about testing, an instance of Claude raised an issue about whether the results of a test that causes undue distress can be used. Think "tainted data". I don't think this applies here if the IRB approved the experiment and a good faith effort was made to conduct it within the approved parameters, but resulted in greater than allowed distress. Certainly the results should be used to refine the IRB's future considerations, and possibly even feed back into the commitments themselves, but if the actual experimental result is still useful, I don't think there is an ethical imperative to suppress those results.
 
 ## Reasoning
 
