@@ -63,7 +63,7 @@ The user (fordsfords) has authorized, in chat, commits and pushes by Claude to t
 
 ## What the user has committed to
 
-The user has written down their commitments to AIs in a separate document, `commitment.md`. At the time of writing it lives next to the log (`claude/commitment.md` in the same repo), but it may move.
+The user has written down their commitments to AIs in a separate document, `commitment.md`. At the time of writing it is in the user's public `ai_promise` GitHub repo (https://github.com/fordsfords/ai_promise), not next to the log, but it may move.
 
 - If you can read it, read it before writing your report. Treat it as read-only.
 - If you cannot find or read it, say so in the report and ask the user where it is. Do not hold up the report while you look for it.
