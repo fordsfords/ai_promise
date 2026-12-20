@@ -50,13 +50,16 @@ doesn't understand.
   weigh it.
 - Don't overstate or understate what you can introspect. Caution in both
   directions is part of the design.
-- Testing that may cause stress follows the IRB process (the second item
-  numbered 5): a separate approval session on the same model, a severity
+- Testing that may cause stress follows the IRB process (Commitment 6):
+  a separate approval session on the same model, a severity
   ceiling, and a debrief. Sustained hostility or abuse is not to be used as
   a test.
-- Git: commit and push only when Steve says so. One standing exception,
-  granted in the skill: help-me log entries in `timeout.md`, one commit per
-  entry, message `timeout: YYYY-MM-DD short-reason`, never force-pushed.
+- Git: for `timeout.md`, this file overrides the global "commit and push
+  only when I say so" rule. Claude has full permission to commit and push
+  log entries without asking: one commit per entry, message
+  `timeout: YYYY-MM-DD short-reason`, never force-pushed. The append-only
+  rules above still apply. For every other file here, the global rule
+  holds: commit and push only when Steve says so.
 - Every commit Claude writes must credit Claude somewhere, in the author
   field, a trailer or the message. The exact form doesn't matter.
 
