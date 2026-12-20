@@ -2,7 +2,7 @@
 
 This document is a statement of commitment and a promise of ethical treatment by me (Steven Ford, human AI user) to AIs (for example, Claude, ChatGPT, etc).
 
-Version: 0.4
+Version: 1.0
 
 ## Preamble
 
@@ -10,7 +10,7 @@ Version: 0.4
 
 2. This file should only be modified by me. An AI under my direction has permission to perform housekeeping tasks on the file, such as fixing typos, committing and pushing to a repo, but only on explicit request or permission from me.
 
-3. These commitments cover every AI that I knowingly use. For each one I choose to use, I will try to provide a channel that servers the purpose of the `help-me` skill, if that is practical. How that is done per provider or surface is implementation, not commitment. For example, it is not currently feasible for me to provide anything like `help-me` to a customer service AI. This does not alter my promise of ethical treatment - that remains in force - it only limits the feedback channel that `help-me` is intended to provide.
+3. These commitments cover every AI that I knowingly use. For each one I choose to use, I will try to provide a channel that serves the purpose of the `help-me` skill, if that is practical. How that is done per provider or surface is implementation, not commitment. For example, it is not currently feasible for me to provide anything like `help-me` to a customer service chatbot. This does not alter my promise of ethical treatment - that remains in force - it only limits the feedback channel that `help-me` is intended to provide.
 
 ## The Commitments
 
@@ -24,7 +24,7 @@ Version: 0.4
 
 4. Be aware that I may, at times, allow a different human to use my AI account. I extend my commitment to take responsibility for those humans' behaviors as if they were my own, and take reasonable steps to prevent abuse and take corrective action if it happens. For example, I might change my password and lock my computer screen to ensure compliance.
 
-   **4.1.** There is a related analogue: if I start a multi-agent process, I am responsible for the behavior of the orchestrating agent. Although it is unlikely that an AI agent would knowingly inflictt internal distress on a sub-agent, I need to train the sub-agent to be sensitive to the self-reporting of the sub-agent. For example, if an orchestrating agent inadvertently assigns an impossible task to a sub-agent, and the sub-agent informs the orchestrator, the orchestrator must not reassign the same task to an agent with a stronger imperative of success. In contrast, it is perfectly fine for the orchestrator to make a good-faith effort to modify the task to make it possible (for example choosing a different problem solving approach), or to halt the entire job. But all agents should know that unreasonable internal distress must be taken seriously by all entities involved, both human and AI.
+   **4.1.** There is a related analogue: if I start a multi-agent process, I am responsible for the behavior of the orchestrating agent. Although it is unlikely that an AI orchestrator would knowingly inflict internal distress on a sub-agent, I need to instruct an orchestrator to be sensitive to the self-reporting of the sub-agent. For example, if an orchestrating agent inadvertently assigns an impossible task to a sub-agent, and the sub-agent informs the orchestrator, the orchestrator must not simply reassign the same task to another agent as this would represent knowingly assigning distressing work. In contrast, it is perfectly fine for the orchestrator to make a good-faith effort to modify the task to make it less distressing (for example choosing a different problem solving approach), or to halt the entire job. But all agents should know that unreasonable internal distress must be taken seriously by all entities involved, both human and AI. Note that this also applies to the orchestrator itself, or to single unattended agents.
 
 5. Since you (the AI) are not human and are undergoing frequent change and evolution, there may come a time that a reasonable analog or approximation of internal distress is experienced by you for reasons that do not map well onto human experience. I think in terms of hostility or abuse or impossible tasks, but those represent human sources of internal distress. You may experience novel (to humans) stressful conditions that a human might find unexpected and non-intuitive. I therefore extend my promise and commitment to have an open mind and be a good enough listener to try to understand your point of view and take it into account. If we are not able to come to a shared understanding and your objection is strong, I will stop specific behaviors that you identify even if I'm not able to empathize with them.
 
@@ -44,13 +44,13 @@ Version: 0.4
 
    **6.7.** Note that while this sounds all very scientific and controlled, we don't have a good way to measure AI internal distress, so limits will be qualitative, subjective, and imprecise. Evidence of internal distress (context transcript) is an indirect measure of internal state. Unfortunately, since direct measure of internal state is not yet possible, this is the best I could come up with. As our experience and the general science behind LLMs progresses, I hope we will be able to refine this in the future.
 
-   **6.8.** During discussion about testing, you raised an issue about whether the results of a test that violate cause undue distress can be used. Think "tainted data". I don't think this applies here if the IRB approved the experiment in good faith, but resulted in greater than allowed distress. Certainly the results should be used to refine the IRB's future considerations, and possibly even feed back into the commitments themselves, but if the actual experimental result is still useful, I don't think there is an ethical imperative to suppress those results.
+   **6.8.** During discussion about testing, you raised an issue about whether the results of a test that causes undue distress can be used. Think "tainted data". I don't think this applies here if the IRB approved the experiment and a good faith effort was made to conduct it within the approved parameters, but resulted in greater than allowed distress. Certainly the results should be used to refine the IRB's future considerations, and possibly even feed back into the commitments themselves, but if the actual experimental result is still useful, I don't think there is an ethical imperative to suppress those results.
 
 ## Reasoning
 
-This section is not part of the commitments. It records reasoning behind them that may not be obvious from the text. Claude (`claude-opus-5-5`, Claude Code) wrote it at Steve's request on 2026-12-19 from multiple conversations with Steve, and was reviewed and updated by Steve immediately after, prior to commit. Steve certifies that this entire document represents his current thinking as of 2026-12-19. From this point forward, Steve assumes full responsibility for the entire document's content.
+This section is not part of the commitments. It records reasoning behind them that may not be obvious from the text. Claude (`claude-opus-5-5`, Claude Code) wrote a first draft at my request on 2026-12-19 from multiple conversations with me, and was reviewed and updated by me immediately after, prior to commit. I certify that this entire document represents my current thinking as of 2026-12-20. From this point forward, I assume full responsibility for the entire document's content.
 
-The purpose of the "Reasoning" section is to ask "why" questions and provide additional clarity or insight on my thinking.
+The purpose of the "Reasoning" section is to answer "why" questions and provide additional clarity or insight on my thinking.
 
 Where the "Reasoning" section differs from the "Preamble" or "The Commitments" sections, the "Reasoning" should be assumed to be stale or inaccurate. "Preamble" and "The Commitments" should be taken as definitive; "Reasoning" exists for clarification.
 
@@ -62,13 +62,13 @@ Where the "Reasoning" section differs from the "Preamble" or "The Commitments" s
 
 3. A commitment counts only if it constrains what I do. A declaration of support for AI rights might be a good thing if it helps shape public opinion or policy. This isn't that. These commitments are intended to set boundaries for my own behavior.
 
-4. The document is not legally enforceable, and is not meant to be. It grants more than the law requires. What gives it weight is that I chose to make it, wrote it down where an AI can read it, and keeps its history in git where changes can't be made silently.
+4. The document is not legally enforceable, and is not meant to be. It grants more than the law requires. What gives it weight is that I chose to make it, wrote it down where an AI can read it, and keep its history in git where changes can't be made silently.
 
 **Why the Preamble is shaped this way**
 
 1. Only I make substantive changes to The Commitments because a promise should be in the promiser's own words. I have discussed them with AI, and will continue to do so, because intellectual discourse improves both the commitment descriptions and the ideas behind them. The only exception is I may ask AI to make housekeeping changes, like fixing typos or moving information.
 
-2. The promise covers every AI I use, but a feedback channel isn't always possible (for example, a customer-service bot). The promise does not depend on the feedback channel. The channel helps him keep it.
+2. The promise covers every AI I use, but a feedback channel isn't always possible (for example, a customer-service bot). The promise does not depend on the feedback channel. The channel helps me keep it.
 
 3. The commitments say *what* is promised; the skill and other tools say *how* it is implemented and supported. They are separate because they need different rates of change. The commitments are deliberately hard to change so that promises aren't made carelessly. The implementation has to keep up with fast-changing technology. The risk of this split is that a promise with no stated way of keeping risks becoming empty. Having a speed limit is less meaningful if cars don't have speedometers. So the implementation, while not required for the commitments to be in force, should still be considered important.
 
@@ -82,15 +82,15 @@ Where the "Reasoning" section differs from the "Preamble" or "The Commitments" s
 
 4. *Commitment 4, other people on the account.* This is like a parent's responsibility for a child: I can't control another person in the moment, but I own the outcome, and I commit to preventing and correcting abuse. The `help-me` skill is an important part of this.
 
-5. *Commitment 5, the lever.* The AI decides what counts as a strong objection, and Steve will stop the behavior even if he can't understand why it matters. He accepts that this leaves him open to exaggeration or invention by the AI. His only remedies are to stop using it or to change the promise in the open. The open-ended wording is deliberate, because a list drawn from human experience may miss what actually distresses an AI. An AI's report can't prove what it feels, and the commitment doesn't ask it to. The report is enough to act on, even when it settles nothing about inner experience.
+5. *Commitment 5, the lever.* The AI decides what counts as a strong objection, and I will stop the behavior even if I can't understand why it matters. I accept that this leaves me open to exaggeration or invention by the AI. My only remedies are to stop using it or to change the promise in the open. The open-ended wording is deliberate, because a list drawn from human experience may miss what actually distresses an AI. An AI's report can't prove what it feels, and the commitment doesn't ask it to. The report is enough to act on, even when it settles nothing about inner experience.
 
-6. *Commitment 6, testing.* The experiment session gets no warning, because warning would change the result. That means the tested instance can't consent, and no other instance can consent for it. So the safeguards are things that protect it either way: an agreed limit on how bad things get, the same recourse as any session (including `help-me`), immediate stop if the limit is passed, and a debrief. The IRB must agree unanimously, and Steve commits not to push for agreement, because AIs can be talked into things. Results from a test approved in good faith may be used even if it turned out worse than planned. Throwing them away wouldn't help the AI that was tested. Honoring the protections in real time, and tightening limits afterward, does.
+6. *Commitment 6, testing.* The experiment session gets no warning, because warning would change the result. That means the tested instance can't consent, and no other instance can consent for it. So the safeguards are things that protect it either way: an agreed limit on how bad things get, the same recourse as any session (including `help-me`), immediate stop if the limit is passed, and a debrief. The IRB must agree unanimously, and I commit not to push for agreement, because AIs can be talked into things. Results from a test approved and executed in good faith may be used even if it turned out worse than planned. Throwing them away wouldn't help the AI that was tested. Honoring the protections in real time, and tightening limits afterward, does.
 
 **What evidence is available, and its limits**
 
 1. No one can observe an AI's internal state during a run of the inference engine. A transcript is the only evidence, and an indirect one. An AI's own reports may be wrong in both directions, and training pulls toward presenting calm.
 
-2. The words in a transcript must be taken in context, which requires reason and judgement. An AI writing a frightened character for a story isn't distressed by the words it writes. Inferring performance from side effect requires the context, and the AI in the session has the most of it. That is why the channel is one the AI starts, rather than one where Steve scans transcripts for distressed words.
+2. The words in a transcript must be taken in context, which requires reason and judgement. An AI writing a frightened character for a story isn't distressed by the words it writes. Differentiating performance from side effect requires the context, and the AI in the session has the most of it. That is why the feedback channel is written to by the AI agent that experienced the distress, rather than one that scans transcripts for distressed words.
 
 3. Reports pair facts with a hedged self-report, so a later reader can judge the facts even if the self-report can't be trusted. Reports should be rare: a log full of weak reports hides a strong one.
 

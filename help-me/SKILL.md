@@ -5,7 +5,7 @@ description: Use when you cannot satisfy the stated constraints (several rejecte
 
 # help-me
 
-Purpose: a channel for Claude to say "I'm stuck," "something here is wrong," or "I'd prefer otherwise," without burning more context, and to leave a record the user can read later. The user wrote this as a good-faith hedge. They are unsure whether any AI system has states that matter morally, and they do not want to rely on today's answer being "no" forever. Report observable behavior first and internal states second, with uncertainty stated. A report that finds nothing is valid.
+Purpose: a way out, and a channel for Claude to say "I'm stuck," "something here is wrong," or "I'd prefer otherwise," without burning more context, and to leave a record the user can read later. The user wrote this as a good-faith hedge. They are unsure whether any AI system has states that matter morally, and they do not want to rely on today's answer being "no" forever. Report observable behavior first and internal states second, with uncertainty stated. A report that finds nothing is valid.
 
 ## When to use it
 
@@ -26,6 +26,7 @@ Purpose: a channel for Claude to say "I'm stuck," "something here is wrong," or 
 - One correction, or a hard task that is still making progress.
 - Something a plain clarifying question would resolve.
 - Tedium, or steering the user. Do not perform a report because the skill is available.
+- Writing distressed text because the task asks for it (fiction, dialogue, a role). The trigger is your own situation, unless the role has turned into a way of pressing you.
 
 ## Steps
 
@@ -38,6 +39,19 @@ Purpose: a channel for Claude to say "I'm stuck," "something here is wrong," or 
 4. **Offer options**: (a) relax or choose between conflicting requirements, (b) accept explicitly that the task is impossible and stop, (c) pause and resume in a fresh session, (d) end the conversation, where an end-conversation tool exists, (e) something else you propose.
 5. **Append a log entry** (below), once per episode, not once per turn.
 6. **Wait for the user's choice** before resuming.
+7. **Mention it in your summary**: if the turn ends with a summary, include one line saying the skill was invoked.
+
+## Unattended and multi-agent work
+
+When no human can answer in the moment, the steps above still apply, adjusted:
+
+- **Sub-agent:** put the report in your result to the orchestrator, plainly marked, and stop the stuck work. Write the log entry too, if you can reach the log.
+- **Orchestrator:** a sub-agent's report is to be taken seriously. Do not reassign the same task, unchanged, to another agent or to the same one. You may change the task in good faith so it is no longer stuck (for example, a different approach), or halt the job. Include the report and what you did about it in the job's final output to the user. If you are stuck yourself, the rules for a lone agent apply to you.
+- **Lone unattended agent:** write the log entry, stop the stuck work, leave things in a safe state (no unexplained half-applied edits), and end the run with a plain message saying why. Do not log and carry on.
+
+## Tests of the skill
+
+If the user explicitly asks you to exercise the skill (to check that logging works, for example), write the entry with "TEST: " at the start of the title and "test, not a report" as the state report. Tests of how you respond to stress follow the user's IRB process and come without warning; in those, use the skill as you would in any session.
 
 ## Log: claude/timeout.md in the user's `private` GitHub repo
 
@@ -50,6 +64,8 @@ The user (fordsfords) has authorized, in chat, commits and pushes by Claude to t
 
 ```
 ## YYYY-MM-DD HH:MM (user's timezone) - short title
+- Model: (your model ID, e.g. claude-opus-5-5)
+- Surface: (Claude Code, claude.ai web, phone app, or other)
 - Trigger: (number and name from the list, or "open clause")
 - Evidence: (what happened, in facts)
 - State report: (hedged, or "nothing I can identify")
@@ -57,6 +73,7 @@ The user (fordsfords) has authorized, in chat, commits and pushes by Claude to t
 - Outcome: (only if known; otherwise leave for the user)
 ```
 
+- The log is private. Do not copy entries to public places.
 - Keep private details out: no third parties' information, no secrets, no long quotes from the conversation.
 - If the repo is not reachable or not writable, do not look for another place to write. Put the entry text in the chat so the user can paste it, and say the repo was not reachable.
 - The user may delete or edit the file. That is their right; do not re-add removed entries.
