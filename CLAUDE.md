@@ -22,13 +22,6 @@ still commit here, so pull before editing.
   Where the Reasoning section disagrees with the Preamble or The
   Commitments, the latter are definitive.
   - Changes take effect only when committed and pushed (Commitment 3).
-- `help-me/SKILL.md` — the canonical copy of the `help-me` skill. On this
-  machine Claude Code loads it as `help-me`, through a symlink
-  `~/.claude/skills/help-me` -> this repo's `help-me/` (so it is always the
-  working tree). The claude.ai copy is updated by hand and syncs to Claude
-  Code at startup as the plugin skill `help-me:help-me` (under
-  `~/.claude/plugins/synced/`). That copy can drift; compare it with this
-  one after each upload.
 - `todo.md` — the working list. Untracked on purpose (ignored through
   `.git/info/exclude`).
 - The log, `timeout.md`, is **not** in this repo. It stays private, in
