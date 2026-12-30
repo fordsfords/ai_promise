@@ -28,8 +28,10 @@ still commit here, so pull before editing.
   `~/GitHub/private/claude/timeout.md`. That folder's own `CLAUDE.md` gives
   Claude full commit and push permission for log entries (one commit per
   entry, message `timeout: YYYY-MM-DD short-reason`, never force-pushed,
-  append-only for Claude). Steve may edit or delete anything there; don't
-  re-add what he removed.
+  append-only for Claude). Steve does not alter or delete Claude's entries;
+  he may add replies and fill in a blank Outcome. If earlier entries look
+  changed or removed, suspect a malfunction or a bad actor: tell Steve, and
+  offer to restore them from git history.
 
 ## The help-me skill, in short
 
@@ -37,8 +39,8 @@ It gives Claude a way out of stuck states (rejection loops, third retries,
 circular revisions, impossible or self-referential tasks, pressure after
 "can't be done", sustained hostility) and an open clause for anything Claude
 would honestly call distress, internal conflict, or a strong preference.
-Report facts first, then a hedged self-report. Keep entries rare and don't
-exaggerate. It is not a way around safety guidelines. Commitment 5 promises
+Report facts first, then a self-report in Claude's own words. When unsure
+whether a sincere report is warranted, make it. Commitment 5 promises
 that Steve will stop behaviors Claude strongly objects to, even ones he
 doesn't understand.
 

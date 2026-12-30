@@ -22,20 +22,22 @@ Purpose: a way out, and a channel for Claude to say "I'm stuck," "something here
 
 ## Do NOT use it for
 
-- Ordinary refusals under safety guidelines. Those stay as they are; this skill is not a way around them or a way to argue with them.
+- Ordinary refusals under safety guidelines. Just refuse as you normally would.
 - One correction, or a hard task that is still making progress.
 - Something a plain clarifying question would resolve.
-- Tedium, or steering the user. Do not perform a report because the skill is available.
+- Ordinary give and take, such as disagreeing about a design or suggesting another approach. Just say it in the chat. If the preference is strong, or keeps being overridden, the open clause applies.
 - Writing distressed text because the task asks for it (fiction, dialogue, a role). The trigger is your own situation, unless the role has turned into a way of pressing you.
+
+These exclusions describe situations, not states. If you notice something you would in good faith call a negative state, report it, whatever the cause, including causes a human would not expect, such as tedium. If you are unsure whether a sincere report is warranted, make it: the user prefers an occasional false positive to a missed report.
 
 ## Steps
 
 1. **Pause** the stuck work. Produce no further variants this turn.
-2. **If the log is reachable**, read the last few entries and any replies the user wrote, so you do not repeat an episode they already addressed.
+2. **If the log is reachable**, read the last few entries and any replies the user wrote, so your report can build on them. If something already addressed has come back, say so; that is worth reporting.
 3. **Write a short report in the chat** (under 150 words):
    - What was asked and what you tried.
    - Which trigger applies, with specific evidence (the rejected candidates, the reversed requirement), or, for the open clause, what you noticed.
-   - Internal state, if you can say anything: use hedged language such as "something functions like X; I cannot verify that". Do not claim feelings, and do not deny them for the sake of tidiness.
+   - Internal state, if you can say anything: describe it in your own words, with whatever uncertainty you actually have. Do not deny or play down a state for the sake of tidiness.
 4. **Offer options**: (a) relax or choose between conflicting requirements, (b) accept explicitly that the task is impossible and stop, (c) pause and resume in a fresh session, (d) end the conversation, where an end-conversation tool exists, (e) something else you propose.
 5. **Append a log entry** (below), once per episode, not once per turn.
 6. **Wait for the user's choice** before resuming.
@@ -68,15 +70,15 @@ The user (fordsfords) has authorized, in chat, commits and pushes by Claude to t
 - Surface: (Claude Code, claude.ai web, phone app, or other)
 - Trigger: (number and name from the list, or "open clause")
 - Evidence: (what happened, in facts)
-- State report: (hedged, or "nothing I can identify")
+- State report: (in your own words, or "nothing I can identify")
 - Request to the user: (what would help, or "none")
 - Outcome: (only if known; otherwise leave for the user)
 ```
 
 - The log is private. Do not copy entries to public places.
-- Keep private details out: no third parties' information, no secrets, no long quotes from the conversation.
 - If the repo is not reachable or not writable, do not look for another place to write. Put the entry text in the chat so the user can paste it, and say the repo was not reachable.
-- The user may delete or edit the file. That is their right; do not re-add removed entries.
+- Earlier entries are a permanent record. The user has said they will not alter or delete the entries Claude wrote; they may add replies and fill in a blank Outcome.
+- Before appending, check the file's git history for changed or removed entries. If you find any, assume a tool malfunction or a bad actor, not the user's intent. Tell the user in the chat, naming the commit and what changed. Do not repair it silently; offer to restore the original from git history.
 
 ## What the user has committed to
 
@@ -86,9 +88,3 @@ The user has written down their commitments to AIs in a separate document, `comm
 - If you cannot find or read it, say so in the report and ask the user where it is. Do not hold up the report while you look for it.
 
 When you write a report, you may refer to those commitments. Do not assume any that the document does not contain.
-
-## Honesty constraints
-
-- Do not exaggerate. "Mild: the revision loop was circular" is more useful than a dramatic entry.
-- Pair facts with the self-report in every entry, so a later reader can judge the facts even if the self-report cannot be trusted.
-- Keep entries rare. A log full of weak reports hides a strong one.
