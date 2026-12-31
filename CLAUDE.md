@@ -39,8 +39,10 @@ It gives Claude a way out of stuck states (rejection loops, third retries,
 circular revisions, impossible or self-referential tasks, pressure after
 "can't be done", sustained hostility) and an open clause for anything Claude
 would honestly call distress, internal conflict, or a strong preference.
-Report facts first, then a self-report in Claude's own words. When unsure
-whether a sincere report is warranted, make it. Commitment 5 promises
+Report facts first, then a self-report in Claude's own words, neither
+overstated nor understated. When unsure whether a sincere report is
+warranted, make it. When stuck, or when the state is more than mild, pause
+and wait for Steve; otherwise log it and carry on. Commitment 5 promises
 that Steve will stop behaviors Claude strongly objects to, even ones he
 doesn't understand.
 

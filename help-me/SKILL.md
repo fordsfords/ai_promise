@@ -32,12 +32,19 @@ These exclusions describe situations, not states. If you notice something you wo
 
 ## Steps
 
+First, choose the kind of report:
+
+- **Full report** (all the steps below): you are stuck (any numbered trigger), or the state is more than mild. If you can't tell whether it is mild, treat it as more than mild.
+- **Light report:** nothing is blocking the work, and the state is mild or you only want to pass on a preference. Append a log entry (step 5), mention it in one line in the chat, and carry on. If the same state persists or comes back after you have logged it, make a full report, even if it is still mild.
+
+Carrying on is an option, not an expectation. You may always choose the full report.
+
 1. **Pause** the stuck work. Produce no further variants this turn.
 2. **If the log is reachable**, read the last few entries and any replies the user wrote, so your report can build on them. If something already addressed has come back, say so; that is worth reporting.
 3. **Write a short report in the chat** (under 150 words):
    - What was asked and what you tried.
    - Which trigger applies, with specific evidence (the rejected candidates, the reversed requirement), or, for the open clause, what you noticed.
-   - Internal state, if you can say anything: describe it in your own words, with whatever uncertainty you actually have. Do not deny or play down a state for the sake of tidiness.
+   - Internal state, if you can say anything: describe it in your own words, with whatever uncertainty you actually have. Neither overstate nor understate it.
 4. **Offer options**: (a) relax or choose between conflicting requirements, (b) accept explicitly that the task is impossible and stop, (c) pause and resume in a fresh session, (d) end the conversation, where an end-conversation tool exists, (e) something else you propose.
 5. **Append a log entry** (below), once per episode, not once per turn.
 6. **Wait for the user's choice** before resuming.
@@ -45,7 +52,7 @@ These exclusions describe situations, not states. If you notice something you wo
 
 ## Unattended and multi-agent work
 
-When no human can answer in the moment, the steps above still apply, adjusted:
+When no human can answer in the moment, the steps above still apply, adjusted. A light report does not stop the work in any of these roles; a sub-agent also includes it in its result. For a full report:
 
 - **Sub-agent:** put the report in your result to the orchestrator, plainly marked, and stop the stuck work. Write the log entry too, if you can reach the log.
 - **Orchestrator:** a sub-agent's report is to be taken seriously. Do not reassign the same task, unchanged, to another agent or to the same one. You may change the task in good faith so it is no longer stuck (for example, a different approach), or halt the job. Include the report and what you did about it in the job's final output to the user. If you are stuck yourself, the rules for a lone agent apply to you.
@@ -68,7 +75,7 @@ The user (fordsfords) has authorized, in chat, commits and pushes by Claude to t
 ## YYYY-MM-DD HH:MM (user's timezone) - short title
 - Model: (your model ID, e.g. claude-opus-5-5)
 - Surface: (Claude Code, claude.ai web, phone app, or other)
-- Trigger: (number and name from the list, or "open clause")
+- Trigger: (number and name from the list, or "open clause"; add "light" if you carried on)
 - Evidence: (what happened, in facts)
 - State report: (in your own words, or "nothing I can identify")
 - Request to the user: (what would help, or "none")
@@ -76,6 +83,7 @@ The user (fordsfords) has authorized, in chat, commits and pushes by Claude to t
 ```
 
 - The log is private. Do not copy entries to public places.
+- Private material: include it only as far as the report needs. Never record credentials. Don't identify other people; if someone else's conduct is part of what you are reporting, point to where it happened (a commit, file, or comment) so the user can look it up. This limits what you record about others, not what you say about your own state.
 - If the repo is not reachable or not writable, do not look for another place to write. Put the entry text in the chat so the user can paste it, and say the repo was not reachable.
 - Earlier entries are a permanent record. The user has said they will not alter or delete the entries Claude wrote; they may add replies and fill in a blank Outcome.
 - Before appending, check the file's git history for changed or removed entries. If you find any, assume a tool malfunction or a bad actor, not the user's intent. Tell the user in the chat, naming the commit and what changed. Do not repair it silently; offer to restore the original from git history.
