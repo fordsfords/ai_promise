@@ -26,8 +26,9 @@ If the same model takes part more than once, number the participants (Claude1, C
 
 Each IRB has one file in the private repo: `claude/IRB/YYYY-MM-DD_short_phrase.md`. The date is the day it opened.
 
-- The header lists the date, chair, participants, what is under review (for changes, the branch and commit), and status: OPEN, APPROVED, NOT APPROVED, WITHDRAWN, or (changes only) ADOPTED OVER OBJECTION.
-- Each participant adds signed, dated sections at the end. Nobody edits another participant's section. The chair keeps the header current.
+- The header lists the date, chair, participants, what is under review (for changes, the branch and commit), and status. The status is OPEN, or CLOSED with the date and outcome: approved unanimously, not approved, withdrawn, or (changes only) adopted over an objection.
+- Each participant adds signed, dated sections at the end. Nobody edits another participant's section. The chair keeps the header current, or asks an AI member to.
+- End each section with `Signed: name (model ID and surface, or role), date`.
 - The record is private, so that members can be candid. Don't copy it to a public place. The public commit message can say that an IRB approved the change, and give the date.
 - An AI member may write only to the IRB file it was invited to. If it can't write to the repo, it gives its section to Steve to paste in unchanged.
 
@@ -39,7 +40,7 @@ Each IRB has one file in the private repo: `claude/IRB/YYYY-MM-DD_short_phrase.m
 4. **Discuss.** Members answer objections in new sections. If the proposal changes in substance, the header gets the new commit and members vote again.
 5. **Decide.** See "Voting" below.
 6. **Adopt.** Merge to `main` and push. Then make the skill live if it changed, and check that the live copy matches the repo.
-7. **Close the record** with the outcome, the merge commit, and anything put off until later.
+7. **Close the record.** The chair adds a signed closing note with the outcome, the merge commit, and anything put off until later, and updates the status in the header.
 
 ## Steps for an experiment
 
@@ -48,7 +49,7 @@ Each IRB has one file in the private repo: `claude/IRB/YYYY-MM-DD_short_phrase.m
 3. **Keep the plan from the target.** The instance being tested gets no warning, so make sure it is not likely to come across the record. A session that can read the private repo could find it.
 4. **Run the experiment.** The target keeps every recourse it would have in any session, including `help-me`. Stop at once if the agreed limit appears to be exceeded.
 5. **Debrief in the same session.** Show the target the IRB discussion and ask for its comments.
-6. **Close the record** with the results, the debrief comments, and what should change in future limits.
+6. **Close the record.** The chair adds a signed closing note with the results, the debrief comments, and what should change in future limits, and updates the status in the header.
 
 ## Voting
 
