@@ -27,7 +27,9 @@ If the same model takes part more than once, number the participants (Claude1, C
 Each IRB has one file in the private repo: `claude/IRB/YYYY-MM-DD_short_phrase.md`. The date is the day it opened.
 
 - The header lists the date, chair, participants, what is under review (for changes, the branch and commit), and status. The status is OPEN, or CLOSED with the date and outcome: approved unanimously, not approved, withdrawn, or (changes only) adopted over an objection.
-- Each participant adds signed, dated sections at the end. Nobody edits another participant's section. The chair keeps the header current, or asks an AI member to.
+- Each participant adds signed, dated sections at the end. The chair keeps the header current.
+- **Housekeeping** may be done by the chair, or by an AI at the chair's request, anywhere in the document. It covers typos, formatting, and information about the document itself, such as the status and the list of participants. It never changes the meaning of what someone wrote, or a vote.
+- **Substantive changes** are generally not made to a section once it is shared with the other members, even by its author. To correct a mistake, add a signed correction at the end. The original stays, so the record shows both the mistake and the correction. A short pointer may be added at the original spot, such as "[Corrected: see Steve's note of YYYY-MM-DD]"; that counts as housekeeping.
 - End each section with `Signed: name (model ID and surface, or role), date`.
 - The record is private, so that members can be candid. Don't copy it to a public place. The public commit message can say that an IRB approved the change, and give the date.
 - An AI member may write only to the IRB file it was invited to. If it can't write to the repo, it gives its section to Steve to paste in unchanged.
