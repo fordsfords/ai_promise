@@ -22,8 +22,8 @@ still commit here, so pull before editing.
   Where the Reasoning section disagrees with the Preamble or The
   Commitments, the latter are definitive.
   - Changes take effect only when committed and pushed (Commitment 3).
-- `todo.md` — the working list. Untracked on purpose (ignored through
-  `.git/info/exclude`).
+- `todo.md` — the working list: actions and open decisions. Tracked and
+  public, so private discussion stays out of it. Edit it only on `main`.
 - The log, `timeout.md`, is **not** in this repo. It stays private, in
   `~/GitHub/private/claude/timeout.md`. That folder's own `CLAUDE.md` gives
   Claude full commit and push permission for log entries (one commit per
